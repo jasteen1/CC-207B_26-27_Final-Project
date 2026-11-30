@@ -92,7 +92,7 @@ export default function ProcessDetailPage() {
           </div>
         </div>
       ) : (
-        <Notice tone="info">All steps completed. 🎉</Notice>
+        <Notice tone="info">All steps completed.</Notice>
       )}
     </section>
   );
